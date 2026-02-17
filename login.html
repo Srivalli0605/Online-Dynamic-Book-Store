@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #eef7fb, #dbeef7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    width: 380px;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.login-box h2 {
+    text-align: center;
+    color: #0f6f9c;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #4aa3d8;
+    outline: none;
+    box-shadow: 0 0 6px rgba(74,163,216,0.4);
+}
+
+.btn {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #4aa3d8, #0f6f9c);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.links a {
+    color: #0f6f9c;
+    text-decoration: none;
+    font-weight: 600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <h2>Login</h2>
+
+    <div class="input-group">
+        <input type="email" id="email" placeholder="Email">
+    </div>
+
+    <div class="input-group">
+        <input type="password" id="password" placeholder="Password">
+    </div>
+
+    <button class="btn" onclick="login()">Login</button>
+
+    <div class="links">
+        <p><a href="forgot.html" target="main">Forgot Password?</a></p>
+        <p>Don't have an account? <a href="register.html" target="main">Register</a></p>
+    </div>
+</div>
+
+<script>
+function login() {
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    let user = JSON.parse(localStorage.getItem(email));
+
+    if(user && user.password === password){
+        localStorage.setItem("loggedInUser", email);
+        alert("Login Successful!");
+        window.location.href = "content.html";
+    } else {
+        alert("Invalid Credentials!");
+    }
+}
+</script>
+
+</body>
+</html>

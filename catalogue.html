@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Catalogue</title>
+
+<style>
+body{
+margin:0;
+font-family:"Segoe UI", Arial;
+background:linear-gradient(180deg,#eef7fb,#dbeef7);
+padding:40px;
+}
+
+h2{
+color:#0f6f9c;
+margin-top:40px;
+}
+
+.section{
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:16px;
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:150px;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.price{
+color:#0f6f9c;
+font-weight:bold;
+margin-top:6px;
+}
+
+button{
+margin-top:10px;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+background:linear-gradient(135deg,#4aa3d8,#0f6f9c);
+color:white;
+font-weight:600;
+cursor:pointer;
+}
+
+button:hover{
+transform:translateY(-2px);
+}
+</style>
+
+</head>
+<body>
+
+<h1 style="text-align:center;color:#0f6f9c;">Book Catalogue</h1>
+
+<!-- CSE -->
+<div class="section">
+<h2>CSE Books</h2>
+<div class="grid">
+
+<div class="card">
+<img src="images/cse1.jpg">
+<h4>Data Structures</h4>
+<div class="price">₹450</div>
+<button onclick="addToCart('Data Structures',450,'images/cse1.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/cse2.jpg">
+<h4>Operating Systems</h4>
+<div class="price">₹550</div>
+<button onclick="addToCart('Operating Systems',550,'images/cse2.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/cse3.jpg">
+<h4>DBMS</h4>
+<div class="price">₹600</div>
+<button onclick="addToCart('DBMS',600,'images/cse3.jpg')">Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<!-- IT -->
+<div class="section">
+<h2>IT Books</h2>
+<div class="grid">
+
+<div class="card">
+<img src="images/it1.jpg">
+<h4>Web Technologies</h4>
+<div class="price">₹400</div>
+<button onclick="addToCart('Web Technologies',400,'images/it1.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/it2.jpg">
+<h4>Software Engineering</h4>
+<div class="price">₹520</div>
+<button onclick="addToCart('Software Engineering',520,'images/it2.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/it3.jpg">
+<h4>Computer Networks</h4>
+<div class="price">₹580</div>
+<button onclick="addToCart('Computer Networks',580,'images/it3.jpg')">Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<!-- Civil -->
+<div class="section">
+<h2>Civil Engineering</h2>
+<div class="grid">
+
+<div class="card">
+<img src="images/civil1.jpg">
+<h4>Strength of Materials</h4>
+<div class="price">₹420</div>
+<button onclick="addToCart('Strength of Materials',420,'images/civil1.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/civil2.jpg">
+<h4>Structural Analysis</h4>
+<div class="price">₹500</div>
+<button onclick="addToCart('Structural Analysis',500,'images/civil2.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/civil3.jpg">
+<h4>Environmental Engineering</h4>
+<div class="price">₹480</div>
+<button onclick="addToCart('Environmental Engineering',480,'images/civil3.jpg')">Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<!-- Mechanical -->
+<div class="section">
+<h2>Mechanical Engineering</h2>
+<div class="grid">
+
+<div class="card">
+<img src="images/mech1.jpg">
+<h4>Thermodynamics</h4>
+<div class="price">₹460</div>
+<button onclick="addToCart('Thermodynamics',460,'images/mech1.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/mech2.jpg">
+<h4>Fluid Mechanics</h4>
+<div class="price">₹540</div>
+<button onclick="addToCart('Fluid Mechanics',540,'images/mech2.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/mech3.jpg">
+<h4>Machine Design</h4>
+<div class="price">₹580</div>
+<button onclick="addToCart('Machine Design',580,'images/mech3.jpg')">Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<!-- Fiction -->
+<div class="section">
+<h2>Fiction Books</h2>
+<div class="grid">
+
+<div class="card">
+<img src="images/alchemist.jpg">
+<h4>The Alchemist</h4>
+<div class="price">₹350</div>
+<button onclick="addToCart('The Alchemist',350,'images/alchemist.jpg')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/harrypotter.jfif">
+<h4>Harry Potter</h4>
+<div class="price">₹499</div>
+<button onclick="addToCart('Harry Potter',499,'images/harrypotter.jfif')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/wingsoffire.jfif">
+<h4>Wings of Fire</h4>
+<div class="price">₹420</div>
+<button onclick="addToCart('Wings of Fire',420,'images/wingsoffire.jfif')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/atomichabits.jfif">
+<h4>Atomic Habits</h4>
+<div class="price">₹450</div>
+<button onclick="addToCart('Atomic Habits',450,'images/atomichabits.jfif')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/richdadpoordad.jfif">
+<h4>Rich Dad Poor Dad</h4>
+<div class="price">₹380</div>
+<button onclick="addToCart('Rich Dad Poor Dad',380,'images/richdadpoordad.jfif')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/silentpatient.jpg">
+<h4>The Silent Patient</h4>
+<div class="price">₹399</div>
+<button onclick="addToCart('The Silent Patient',399,'images/silentpatient.jpg')">Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<script>
+function addToCart(name, price, image){
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+cart.push({book:name, price:price, image:image});
+localStorage.setItem("cart", JSON.stringify(cart));
+alert(name + " added to cart!");
+}
+</script>
+
+</body>
+</html>

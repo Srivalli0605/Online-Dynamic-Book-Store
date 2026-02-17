@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="books.css">
+</head>
+<body>
+
+<h2 class="page-title">CSE Books</h2>
+
+<table class="book-table">
+
+<tr>
+<td class="book-card">
+<img src="images/cse1.jpg" width="200">
+<div class="book-details">
+<b>Book:</b> Data Structures<br>
+<div class="price">₹450</div>
+
+<button class="cart-btn"
+onclick="addToCart('Data Structures',450,'images/cse1.jpg')">
+Add to Cart
+</button>
+</div>
+</td>
+
+<td class="book-card">
+<img src="images/cse2.jpg" width="200">
+<div class="book-details">
+<b>Book:</b> Operating Systems<br>
+<div class="price">₹550</div>
+
+<button class="cart-btn"
+onclick="addToCart('Operating Systems',550,'images/cse2.jpg')">
+Add to Cart
+</button>
+</div>
+</td>
+</tr>
+
+<tr>
+<td class="book-card">
+<img src="images/cse3.jpg" width="200">
+<div class="book-details">
+<b>Book:</b> DBMS<br>
+<div class="price">₹600</div>
+
+<button class="cart-btn"
+onclick="addToCart('DBMS',600,'images/cse3.jpg')">
+Add to Cart
+</button>
+</div>
+</td>
+</tr>
+
+</table>
+
+<script>
+function addToCart(name, price, image){
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+cart.push({book:name, price:price, image:image});
+localStorage.setItem("cart", JSON.stringify(cart));
+alert(name + " added to cart!");
+}
+</script>
+
+</body>
+</html>

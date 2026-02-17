@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Your Cart</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:linear-gradient(180deg,#eef7fb,#dbeef7);
+    padding:40px;
+}
+
+h2{
+    text-align:center;
+    color:#0f6f9c;
+    margin-bottom:30px;
+}
+
+.cart-container{
+    width:75%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.12);
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+    border-bottom:1px solid #eee;
+}
+
+.cart-left{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.cart-left img{
+    width:95px;
+    height:130px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.book-name{
+    font-size:17px;
+    font-weight:600;
+}
+
+.book-price{
+    color:#0f6f9c;
+    font-weight:bold;
+    margin-top:6px;
+}
+
+.remove-btn{
+    padding:9px 16px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#ff4d4d,#cc0000);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.remove-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 6px 18px rgba(0,0,0,0.2);
+}
+
+.total{
+    text-align:right;
+    margin-top:25px;
+    font-size:20px;
+    font-weight:bold;
+    color:#0f6f9c;
+}
+
+.empty-msg{
+    text-align:center;
+    font-size:18px;
+    padding:40px 0;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Your Cart</h2>
+
+<div class="cart-container" id="cartContainer"></div>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let container = document.getElementById("cartContainer");
+let total = 0;
+
+if(cart.length === 0){
+    container.innerHTML = "<div class='empty-msg'>Your cart is empty 🛒</div>";
+}
+else{
+
+    cart.forEach((item,index)=>{
+
+        total += Number(item.price);
+
+        container.innerHTML += `
+        <div class="cart-item">
+
+            <div class="cart-left">
+                <img src="${item.image}" 
+                     onerror="this.src='images/placeholder.jpg'">
+                <div>
+                    <div class="book-name">${item.book}</div>
+                    <div class="book-price">₹${item.price}</div>
+                </div>
+            </div>
+
+            <button class="remove-btn"
+                onclick="removeItem(${index})">
+                Remove
+            </button>
+
+        </div>
+        `;
+    });
+
+    container.innerHTML += `
+        <div class="total">
+            Total: ₹${total}
+        </div>
+    `;
+}
+
+function removeItem(index){
+    cart.splice(index,1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    location.reload();
+}
+</script>
+
+</body>
+</html>

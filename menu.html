@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Remove default spacing */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px; /* spacing between links */
+    background: #ffffff;
+    padding: 20px 0; /* navbar height */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* Nav links */
+.navbar a {
+    text-decoration: none;
+    color: #0f6f9c;
+    font-weight: 600;
+    font-size: 19px; /* Bigger text */
+    letter-spacing: 0.6px;
+    position: relative;
+    padding: 6px 4px;
+    transition: 0.3s;
+}
+
+/* Animated underline */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #4aa3d8;
+    left: 0;
+    bottom: -3px;
+    transition: 0.3s;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+.navbar a:hover {
+    color: #4aa3d8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="content.html" target="main">Home</a>
+    <a href="login.html" target="main">Login</a>
+    <a href="register.html" target="main">Registration</a>
+    <a href="catalogue.html" target="main">Catalogue</a>
+    <a href="cart.html" target="main">Cart</a>
+</div>
+
+</body>
+</html>

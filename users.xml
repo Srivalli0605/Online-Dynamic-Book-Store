@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<users>
+
+    <user id="U001">
+        <username>srivalli</username>
+        <password encrypted="true">
+            e10adc3949ba59abbe56e057f20f883e
+        </password>
+        <email>srivalli@gmail.com</email>
+
+        <purchaseHistory>
+            <purchase>
+                <bookID>CSE101</bookID>
+                <title>Data Structures</title>
+                <price currency="INR">450</price>
+                <date>2026-02-16</date>
+            </purchase>
+
+            <purchase>
+                <bookID>FIC101</bookID>
+                <title>The Alchemist</title>
+                <price currency="INR">350</price>
+                <date>2026-02-15</date>
+            </purchase>
+        </purchaseHistory>
+    </user>
+
+</users>

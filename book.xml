@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<bookstore>
+
+    <!-- CSE Books -->
+    <category name="CSE">
+        <book id="CSE101">
+            <title>Data Structures</title>
+            <author>Seymour Lipschutz</author>
+            <genre>Computer Science</genre>
+            <price currency="INR">450</price>
+            <availability>In Stock</availability>
+        </book>
+
+        <book id="CSE102">
+            <title>Operating Systems</title>
+            <author>Galvin</author>
+            <genre>Computer Science</genre>
+            <price currency="INR">550</price>
+            <availability>In Stock</availability>
+        </book>
+
+        <book id="CSE103">
+            <title>DBMS</title>
+            <author>Korth</author>
+            <genre>Computer Science</genre>
+            <price currency="INR">600</price>
+            <availability>Out of Stock</availability>
+        </book>
+    </category>
+
+    <!-- IT Books -->
+    <category name="IT">
+        <book id="IT101">
+            <title>Web Technologies</title>
+            <author>Uttam K Roy</author>
+            <genre>Information Technology</genre>
+            <price currency="INR">400</price>
+            <availability>In Stock</availability>
+        </book>
+    </category>
+
+    <!-- Civil Books -->
+    <category name="Civil">
+        <book id="CIV101">
+            <title>Strength of Materials</title>
+            <author>Bansal</author>
+            <genre>Engineering</genre>
+            <price currency="INR">420</price>
+            <availability>In Stock</availability>
+        </book>
+    </category>
+
+    <!-- Mechanical Books -->
+    <category name="Mechanical">
+        <book id="MECH101">
+            <title>Thermodynamics</title>
+            <author>P.K. Nag</author>
+            <genre>Engineering</genre>
+            <price currency="INR">460</price>
+            <availability>In Stock</availability>
+        </book>
+    </category>
+
+    <!-- Fiction -->
+    <category name="Fiction">
+        <book id="FIC101">
+            <title>The Alchemist</title>
+            <author>Paulo Coelho</author>
+            <genre>Fiction</genre>
+            <price currency="INR">350</price>
+            <availability>In Stock</availability>
+        </book>
+
+        <book id="FIC102">
+            <title>Harry Potter</title>
+            <author>J.K. Rowling</author>
+            <genre>Fantasy</genre>
+            <price currency="INR">499</price>
+            <availability>In Stock</availability>
+        </book>
+    </category>
+
+</bookstore>

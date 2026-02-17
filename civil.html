@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="books.css">
+</head>
+<body>
+
+<h2 class="page-title">Civil Engineering Books</h2>
+
+<table class="book-table">
+
+<tr>
+<td class="book-card">
+<img src="images/civil1.jpg" width="200">
+<div class="book-details">
+<b>Book:</b> Strength of Materials<br>
+<b>Author:</b> Bansal<br>
+<div class="price">₹420</div>
+
+<button class="cart-btn"
+onclick="addToCart('Strength of Materials',420,'images/civil1.jpg')">
+Add to Cart
+</button>
+</div>
+</td>
+
+<td class="book-card">
+<img src="images/civil2.jpg" width="200">
+<div class="book-details">
+<b>Book:</b> Structural Analysis<br>
+<b>Author:</b> C.S. Reddy<br>
+<div class="price">₹500</div>
+
+<button class="cart-btn"
+onclick="addToCart('Structural Analysis',500,'images/civil2.jpg')">
+Add to Cart
+</button>
+</div>
+</td>
+</tr>
+
+<tr>
+<td class="book-card">
+<img src="images/civil3.jpg" width="200">
+<div class="book-details">
+<b>Book:</b> Environmental Engineering<br>
+<b>Author:</b> Peavy<br>
+<div class="price">₹480</div>
+
+<button class="cart-btn"
+onclick="addToCart('Environmental Engineering',480,'images/civil3.jpg')">
+Add to Cart
+</button>
+</div>
+</td>
+</tr>
+
+</table>
+
+<script>
+function addToCart(name, price, image){
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+cart.push({book:name, price:price, image:image});
+localStorage.setItem("cart", JSON.stringify(cart));
+alert(name + " added to cart!");
+}
+</script>
+
+</body>
+</html>
